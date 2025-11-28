@@ -1,0 +1,137 @@
+h1 {
+    color: rgb(243, 50, 108);
+}
+h2 {
+    color: rgb(88, 46, 85);
+}
+body {
+    background-color: rgb(237, 167, 247);
+    color: rgb(97, 2, 89);
+}
+nav ul {
+    list-style-type: none;
+    padding: 300
+    ;
+}
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+a {
+    text-decoration: none;
+    color: rgb(252, 67, 122);
+}
+a:hover {
+    text-decoration: underline;
+}
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 14px;
+    color: rgb(150, 150, 150);
+}
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+button {
+    background-color: rgb(252, 67, 122);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: rgb(200, 50, 100);
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+header {
+    position: fixed;
+    top : 0;
+    left: 0;
+    z-index: index 2;;
+    background-color: rgb(255, 182, 193);
+    height: 120px;
+    width: 100%;
+}
+main {
+    margin-top: 240px;
+    padding: 200px;
+}
+section {
+    margin-bottom: 40px;
+}
+section div {
+    margin-bottom: 20px;
+}
+section h2 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: rgb(240, 170, 181);
+}
+footer p {
+    margin: 0;
+}
+nav ul li a {
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: rgb(252, 88, 112);
+}
+nav {
+    margin-top: 40px;
+}
+header a img {
+    height: 100px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+header h2 {
+    display: inline-block;
+    margin-left: 20px;
+    vertical-align: middle;
+}
+header nav {
+    display: inline-block;
+    float: right;
+    margin-right: 20px;
+    margin-top: 40px;
+}
+header nav ul li {
+    margin-right: 30px;
+}
+header nav ul li a {
+    font-size: 18px;
+}
+header nav ul li a:hover {
+    color: rgb(150, 0, 50);
+}
+section div img {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+section div p {
+    font-size: 16px;
+    color: rgb(50, 20, 70);
+}
+section h2 {
+    color: rgb(150, 0, 50);
+}
+
+/* 
+*
+* /
+programa
+#programa {
+background-color: rgb(255, 200, 220); 
